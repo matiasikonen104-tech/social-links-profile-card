@@ -1,0 +1,85 @@
+:root {
+    /* Colors */
+    --color-green: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --color-grey-800: hsl(0, 0%, 12%);
+    --color-grey-900: hsl(0, 0%, 8%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.social-card {
+    height: 550px;
+    width: 350px;
+    background-color: var(--color-grey-800);
+    margin: 0 auto;
+    border-radius: 16px;
+}
+
+.avatar-img img {
+    display: block;
+    margin: 20px auto 0;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.social-heading {
+    color: var(--color-white);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-location p {
+    color: var(--color-green);
+    text-align: center;
+    margin-top: 10px;
+}
+
+.social-work p {
+    text-align: center;
+    color: grey;
+    margin-top: 18px;   
+}
+
+/* container + list */
+.social-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.social-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.social-links ul li {
+  width: 80%;
+  text-align: center;
+  background-color: var(--color-grey-700);
+  border-radius: 6px;
+  color: var(--color-white); 
+  padding: 12px;             
+  font-weight: 600;           
+}
+
